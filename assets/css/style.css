@@ -1,0 +1,237 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  color: #1f2937;
+  line-height: 1.6;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Remove white gap above hero */
+section:first-of-type {
+  margin-top: 0 !important;
+}
+
+/* ================= HEADINGS ================= */
+h1, h2, h3, h4, h5 {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ================= COLORS ================= */
+.accent-orange { color: #F97316; }
+.bg-accent-orange { background-color: #F97316; }
+.bg-dark-custom { background-color: #111827; }
+.text-dark-custom { color: #111827; }
+
+/* ================= CONTAINER FIX ================= */
+.container-custom {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* ================= NAVBAR ================= */
+.sticky-nav {
+  backdrop-filter: blur(10px);
+  background: rgba(17, 24, 39, 0.95);
+  transition: 0.3s ease;
+}
+
+.logo-scale {
+  transform: scale(1.2);
+  transform-origin: left center;
+}
+
+/* ================= HERO SECTION ================= */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* ================= HERO ANIMATION ================= */
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slideUp {
+  animation: slideUp 1s ease-out forwards;
+}
+
+.delay-1 { animation-delay: 0.3s; opacity: 0; }
+.delay-2 { animation-delay: 0.6s; opacity: 0; }
+.delay-3 { animation-delay: 0.9s; opacity: 0; }
+
+/* ================= BUTTONS ================= */
+.btn-primary {
+  background-color: #F97316;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  display: inline-block;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  background-color: #ea580c;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 2px solid #F97316;
+  color: #F97316;
+  padding: 12px 28px;
+  border-radius: 8px;
+  display: inline-block;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-outline:hover {
+  background-color: #F97316;
+  color: white;
+}
+
+/* Align multiple buttons */
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* ================= PROCESS SECTION ================= */
+.process-step {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  transition: 0.4s ease;
+}
+
+.process-step:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* ================= CARDS ================= */
+.service-card,
+.product-card,
+.project-card {
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.service-card:hover,
+.product-card:hover,
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+/* ================= IMAGES ================= */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Prevent broken layout if image missing */
+img:not([src]) {
+  display: none;
+}
+
+/* ================= SCROLL REVEAL ================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= FOOTER ================= */
+footer {
+  width: 100%;
+  overflow: hidden;
+}
+
+footer a {
+  transition: 0.3s ease;
+}
+
+footer a:hover {
+  color: #F97316;
+}
+
+/* ================= FORM STYLING ================= */
+input, textarea {
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #F97316;
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.2);
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .hero-section {
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .button-group {
+    justify-content: center;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+}

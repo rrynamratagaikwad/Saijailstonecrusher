@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Saijal Stone Crusher</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+body { scroll-behavior: smooth; }
+.sticky-nav { background: rgba(0,0,0,0.9); backdrop-filter: blur(8px); }
+.accent-orange { color: #f97316; }
+.bg-accent-orange { background-color: #f97316; }
+.bg-charcoal { background-color: #111827; }
+.gallery-img {
+    transition: transform 0.4s ease;
+}
+.gallery-img:hover {
+    transform: scale(1.08);
+}
+</style>
+</head>
+
+<body class="font-sans text-gray-800">
+
+<!-- ================= TOPBAR ================= -->
+<div class="w-full bg-white border-b border-gray-200 text-sm">
+<div class="container mx-auto px-6 py-2 flex justify-between items-center">
+
+<div class="hidden md:flex items-center space-x-6 text-gray-700">
+<div class="flex items-center space-x-2">
+<i class="fas fa-phone text-orange-500"></i>
+<span>+91 7020573134</span>
+</div>
+<div class="flex items-center space-x-2">
+<i class="fas fa-envelope text-orange-500"></i>
+<span>saijalstone@gmail.com</span>
+</div>
+</div>
+
+<div class="hidden md:flex items-center space-x-4 text-gray-600">
+<i class="fas fa-clock text-orange-500"></i>
+<span>Mon - Sun : 09:00 AM - 09:00 PM</span>
+</div>
+
+</div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="fixed w-full z-50 sticky-nav border-b border-gray-800 py-4">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+
+              <!-- Navbar -->
+<nav class="navbar-height flex items-center">
+    
+    <!-- Logo -->
+    <a href="index.html" class="flex items-center">
+        <img src="assets/images/hero/logo.png"
+             alt="Saijal Stone Logo"
+             class="logo-size">
+    </a>
+
+</nav>
+
+<style>
+/* Navbar Height */
+.navbar-height {
+    height: 50px; /* Adjust navbar height here */
+}
+
+/* Logo Size */
+.logo-size {
+    height: 100px; /* Adjust logo size here */
+    width: auto;
+}
+</style>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center space-x-8 text-sm font-bold tracking-wide text-white">
+
+            <a href="index.html" class="hover:text-orange-400 transition duration-300">Home</a>
+            <a href="about.html" class="hover:text-orange-400 transition duration-300">About Us</a>
+            <a href="services.html" class="hover:text-orange-400 transition duration-300">Services</a>
+            <a href="products.html" class="hover:text-orange-400 transition duration-300">Products</a>
+            <a href="projects.html" class="hover:text-orange-400 transition duration-300">Projects</a>
+            <a href="gallery.html" class="hover:text-orange-400 transition duration-300">Gallery</a>
+            <a href="contact.html" class="hover:text-orange-400 transition duration-300">Contact</a>
+
+            <!-- WhatsApp Chat Button -->
+            <a href="https://wa.me/917020573134" target="_blank"
+               class="flex items-center gap-2 bg-gray-100 text-green-600 px-4 py-2 rounded-md hover:bg-gray-200 transition duration-300">
+
+                <i class="fab fa-whatsapp text-green-500"></i>
+                <span>Chat</span>
+
+            </a>
+
+        </div>
+
+        <!-- Mobile Menu Icon -->
+        <div class="md:hidden text-white text-2xl">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </div>
+</nav>
+<div class="h-32"></div>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="relative h-[50vh] flex items-center justify-center bg-cover bg-center"
+style="background-image: url('assets/images/hero/gallerypage.jpg');">
+
+    <!-- Dark Overlay (Same Theme) -->
+    <div class="absolute inset-0 bg-black/50"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 text-center text-white px-6" data-aos="fade-up">
+
+        <h1 class="text-3xl md:text-5xl font-bold leading-tight drop-shadow-2xl animate-slideUp delay-1">
+            Our Gallery
+        </h1>
+
+        <p class="max-w-2xl mx-auto text-lg text-gray-200 mt-4">
+            A Visual Showcase of Our Crushing Plant & Projects
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= GALLERY GRID ================= -->
+<section class="py-20 bg-white">
+<div class="container mx-auto px-6 text-center">
+<h2 class="text-4xl font-bold mb-12">Plant & Project Images</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80"
+     class="w-full h-64 object-cover rounded-lg shadow-lg gallery-img" data-aos="zoom-in">
+
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+     class="w-full h-64 object-cover rounded-lg shadow-lg gallery-img" data-aos="zoom-in" data-aos-delay="200">
+
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=800&q=80"
+     class="w-full h-64 object-cover rounded-lg shadow-lg gallery-img" data-aos="zoom-in" data-aos-delay="400">
+
+<img src="https://images.unsplash.com/photo-1598257006463-7d8b8e7d98b1?auto=format&fit=crop&w=800&q=80"
+     class="w-full h-64 object-cover rounded-lg shadow-lg gallery-img" data-aos="zoom-in">
+
+<img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a8b5?auto=format&fit=crop&w=800&q=80"
+     class="w-full h-64 object-cover rounded-lg shadow-lg gallery-img" data-aos="zoom-in" data-aos-delay="200">
+
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80"
+     class="w-full h-64 object-cover rounded-lg shadow-lg gallery-img" data-aos="zoom-in" data-aos-delay="400">
+
+</div>
+</div>
+</section>
+
+<!-- ================= CTA SECTION ================= -->
+<section class="py-20 bg-charcoal text-center text-white">
+<div class="container mx-auto px-6" data-aos="fade-up">
+<h2 class="text-4xl font-bold mb-6">Want to Visit Our Plant?</h2>
+<p class="mb-8 text-gray-300">Contact us to schedule a visit or request bulk supply details.</p>
+<a href="contact.html"
+   class="bg-accent-orange px-8 py-4 font-bold hover:bg-orange-600 transition">
+   Contact Now
+</a>
+</div>
+</section>
+
+<!-- ================= PROFESSIONAL FOOTER ================= -->
+<footer class="bg-black text-gray-400 pt-16 pb-6">
+  <div class="container mx-auto px-6 grid md:grid-cols-4 gap-10">
+
+    <!-- Company Info -->
+    <div>
+      <h3 class="text-white text-2xl font-bold mb-4">Saijal Stone Crusher</h3>
+      <p class="text-gray-500 leading-relaxed mb-4">
+        Leading manufacturer & supplier of premium quality aggregates,
+        crushed sand (M-Sand), and construction materials for residential,
+        commercial, and infrastructure projects.
+      </p>
+      <p class="text-gray-600 text-sm">
+        Delivering strength, durability & trust since inception.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Quick Links</h4>
+      <ul class="space-y-3">
+        <li><a href="index.html" class="hover:text-orange-500 transition">Home</a></li>
+        <li><a href="about.html" class="hover:text-orange-500 transition">About Us</a></li>
+        <li><a href="services.html" class="hover:text-orange-500 transition">Services</a></li>
+        <li><a href="products.html" class="hover:text-orange-500 transition">Products</a></li>
+        <li><a href="projects.html" class="hover:text-orange-500 transition">Projects</a></li>
+        <li><a href="contact.html" class="hover:text-orange-500 transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Our Products -->
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Our Products</h4>
+      <ul class="space-y-3">
+        <li><span class="hover:text-orange-500 transition cursor-pointer">Crushed Sand (M-Sand)</span></li>
+        <li><span class="hover:text-orange-500 transition cursor-pointer">6MM, 10MM, 20MM Aggregates</span></li>
+        <li><span class="hover:text-orange-500 transition cursor-pointer">Stone Dust</span></li>
+        <li><span class="hover:text-orange-500 transition cursor-pointer">GSB & Murum</span></li>
+        <li><span class="hover:text-orange-500 transition cursor-pointer">Washed Sand</span></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Contact Info</h4>
+      <ul class="space-y-3 text-gray-500">
+        <li>
+          <i class="fas fa-map-marker-alt mr-2 text-orange-500"></i>
+         At Post Wadzire, Tal. Sinnar, Dist. Nashik Maharashtra, India
+        </li>
+        <li>
+          <i class="fas fa-phone-alt mr-2 text-orange-500"></i>
+          +91 7020573134
+        </li>
+        <li>
+          <i class="fas fa-envelope mr-2 text-orange-500"></i>
+          saijalstone@gmail.com
+        </li>
+      </ul>
+
+      <!-- Social Media -->
+      <div class="flex space-x-4 mt-5 text-lg">
+        <a href="#" class="hover:text-orange-500 transition"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="hover:text-orange-500 transition"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="hover:text-orange-500 transition"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="text-center text-gray-600 mt-12 border-t border-gray-800 pt-6 text-sm">
+    © 2026 <span class="text-white font-semibold">Saijal Stone Crusher</span>. 
+    All Rights Reserved. | Designed for Quality Infrastructure Development.
+  </div>
+</footer>
+
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+</body>
+</html>
